@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hired, Not Filtered — Official Companion Toolkit | Daniel K. Brooks</title>
+  <meta name="description" content="Download the official free Companion Toolkit for Hired, Not Filtered by Daniel K. Brooks: Notion Job Search Pipeline CSV, Career Evidence Bank, 25-Point Anti-AI-Voice Checklist, 48 Modular Prompts, and 18 Outreach &amp; Salary Scripts." />
+  <meta property="og:title" content="Hired, Not Filtered — Official Companion Toolkit" />
+  <meta property="og:description" content="Free downloadable templates, Notion Job Search Pipeline (CSV), 48 AI prompts, and 18 outreach &amp; salary scripts paired with the book by Daniel K. Brooks." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/cover-square.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230F172A'/><rect x='14' y='14' width='36' height='36' rx='6' fill='none' stroke='%23F59E0B' stroke-width='4'/><path d='M23 33l6 6 13-14' fill='none' stroke='%23F59E0B' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
+  <style>
+    :root {
+      --bg-deep: #0b1220;
+      --bg-navy: #0f172a;
+      --bg-card: #162036;
+      --bg-card-hover: #1c2944;
+      --border: rgba(148, 163, 184, 0.18);
+      --border-amber: rgba(245, 158, 11, 0.45);
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --amber: #f59e0b;
+      --amber-bright: #fbbf24;
+      --amber-dim: rgba(245, 158, 11, 0.14);
+      --green: #34d399;
+      --radius: 14px;
+      --shadow-lg: 0 24px 60px rgba(2, 6, 23, 0.55);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(245, 158, 11, 0.08), transparent 36%),
+        radial-gradient(circle at 82% 8%, rgba(56, 189, 248, 0.07), transparent 34%),
+        linear-gradient(180deg, #0b1220 0%, #0f172a 42%, #0b1220 100%);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 18, 32, 0.78);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 64px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.96rem;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--amber);
+      box-shadow: 0 0 12px rgba(245, 158, 11, 0.8);
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--amber-bright);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--amber-dim);
+      border: 1px solid var(--border-amber);
+      color: var(--amber-bright) !important;
+      font-weight: 600;
+      font-size: 0.85rem;
+    }
+
+    .nav-cta:hover {
+      background: rgba(245, 158, 11, 0.24);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--amber-dim);
+      border: 1px solid var(--border-amber);
+      color: var(--amber-bright);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.25rem);
+      line-height: 1.12;
+      font-weight: 850;
+      letter-spacing: -0.02em;
+      margin: 0 0 16px;
+    }
+
+    h1 .accent {
+      color: var(--amber);
+    }
+
+    .hero-sub {
+      font-size: 1.08rem;
+      color: var(--text-secondary);
+      margin: 0 0 26px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 24px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+      color: #0b1220;
+      font-weight: 800;
+      font-size: 1rem;
+      text-decoration: none;
+      box-shadow: 0 12px 32px rgba(245, 158, 11, 0.28);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 38px rgba(245, 158, 11, 0.38);
+      filter: brightness(1.05);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 20px;
+      border-radius: 11px;
+      background: rgba(148, 163, 184, 0.08);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      font-weight: 600;
+      font-size: 0.96rem;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(148, 163, 184, 0.15);
+      border-color: rgba(148, 163, 184, 0.35);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .check-dot {
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .cover-stage {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .cover-stage::before {
+      content: "";
+      position: absolute;
+      inset: 12% 10%;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.3), transparent 70%);
+      filter: blur(36px);
+      z-index: 0;
+    }
+
+    .cover-card {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 390px;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      box-shadow: var(--shadow-lg);
+      background: #0f172a;
+    }
+
+    .cover-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Section Headings */
+    section {
+      padding: 46px 0;
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+    }
+
+    .section-kicker {
+      color: var(--amber);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: clamp(1.55rem, 3vw, 2.1rem);
+      line-height: 1.2;
+      margin: 0 0 10px;
+      letter-spacing: -0.015em;
+    }
+
+    .section-desc {
+      color: var(--text-secondary);
+      margin: 0;
+      max-width: 660px;
+    }
+
+    /* Toolkit Grid */
+    .toolkit-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 18px;
+    }
+
+    .file-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 22px;
+      border-radius: var(--radius);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+
+    .file-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-amber);
+      background: var(--bg-card-hover);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .tag-chapter {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: var(--amber-dim);
+      color: var(--amber-bright);
+    }
+
+    .tag-type {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      padding: 3px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .file-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.07rem;
+      line-height: 1.3;
+    }
+
+    .file-card p {
+      margin: 0 0 18px;
+      font-size: 0.91rem;
+      color: var(--text-secondary);
+    }
+
+    .card-footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .dl-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.85rem;
+      font-weight: 650;
+      color: var(--amber-bright);
+      text-decoration: none;
+    }
+
+    .dl-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Quick Start Tabs */
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+    }
+
+    .tab-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-secondary);
+      padding: 9px 16px;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 650;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--text-primary);
+      border-color: rgba(148, 163, 184, 0.38);
+    }
+
+    .tab-btn.active {
+      background: var(--amber);
+      color: #0b1220;
+      border-color: var(--amber);
+    }
+
+    .tab-pane {
+      display: none;
+    }
+
+    .tab-pane.active {
+      display: block;
+    }
+
+    .steps {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 14px;
+    }
+
+    .steps li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--amber-dim);
+      border: 1px solid var(--border-amber);
+      color: var(--amber-bright);
+      font-weight: 800;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .step-body strong {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--text-primary);
+    }
+
+    .step-body span {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+    }
+
+    .inline-code {
+      font-family: var(--font-mono);
+      font-size: 0.85em;
+      background: rgba(148, 163, 184, 0.14);
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: #fde68a;
+    }
+
+    /* Starter Prompt Box */
+    .prompt-box {
+      background: #0a101d;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--amber);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .prompt-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      background: rgba(255, 255, 255, 0.03);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .prompt-title {
+      font-family: var(--font-mono);
+      font-size: 0.83rem;
+      color: var(--amber-bright);
+      font-weight: 700;
+    }
+
+    .copy-btn {
+      appearance: none;
+      border: 1px solid var(--border-amber);
+      background: var(--amber-dim);
+      color: var(--amber-bright);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      background: rgba(245, 158, 11, 0.25);
+    }
+
+    .prompt-pre {
+      margin: 0;
+      padding: 18px;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      line-height: 1.55;
+      color: #e2e8f0;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    /* Review Banner & Footer */
+    .review-note {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.10), rgba(30, 41, 59, 0.72));
+      border: 1px solid var(--border-amber);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .review-note h3 {
+      margin: 0 0 6px;
+      font-size: 1.2rem;
+    }
+
+    .review-note p {
+      margin: 0;
+      color: var(--text-secondary);
+      max-width: 660px;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0 42px;
+      margin-top: 24px;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 840px) {
+      .hero {
+        padding: 40px 0 36px;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .cover-stage {
+        order: -1;
+      }
+      .cover-card {
+        max-width: 280px;
+      }
+      .nav-links a:not(.nav-cta) {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>HIRED, NOT FILTERED</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#whats-inside">What's Inside</a>
+        <a href="#quick-start">3-Min Setup</a>
+        <a href="#starter-prompt">P01 Master Prompt</a>
+        <a class="nav-cta" href="downloads/Hired-Not-Filtered-Companion-Toolkit.zip" download>Download .ZIP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Official Reader Companion Toolkit &middot; 100% Free</div>
+          <h1>Hired, <span class="accent">Not Filtered</span><br />Companion Toolkit</h1>
+          <p class="hero-sub">
+            Every template, checklist, Notion database, AI prompt, and word-for-word script paired with
+            <strong><em>Hired, Not Filtered</em></strong> by <strong>Daniel K. Brooks</strong>.
+            No signup wall, no spam—just download and start your 14-day sprint.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="downloads/Hired-Not-Filtered-Companion-Toolkit.zip" download>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Complete Toolkit (.ZIP)
+            </a>
+            <a class="btn-secondary" href="#quick-start">3-Minute Quick Start &darr;</a>
+          </div>
+          <div class="hero-meta">
+            <span><span class="check-dot">&#10003;</span> 9 Ready-to-Use Files</span>
+            <span><span class="check-dot">&#10003;</span> Notion, Excel, Docs &amp; Obsidian</span>
+            <span><span class="check-dot">&#10003;</span> ChatGPT, Claude &amp; Gemini Ready</span>
+          </div>
+        </div>
+
+        <div class="cover-stage">
+          <div class="cover-card">
+            <img src="assets/cover-square.jpg" alt="Hired, Not Filtered by Daniel K. Brooks — Book Cover" width="1000" height="1000" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="whats-inside">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Included Inside the Bundle</div>
+          <h2>Everything You Need to Run the Proof-First System</h2>
+          <p class="section-desc">
+            Grab the complete bundle above, or download any individual template file directly below.
+          </p>
+        </div>
+
+        <div class="toolkit-grid">
+          <article class="file-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-chapter">Chapter 2</span>
+                <span class="tag-type">.MD</span>
+              </div>
+              <h3>01 — Career Evidence Bank Template</h3>
+              <p>Structured STAR-M master fact anchor with two completed real-world examples, blank reusable cards, and the 6-dimension non-sales quantification cheat sheet.</p>
+            </div>
+            <div class="card-footer">
+              <a class="dl-link" href="downloads/files/01-career-evidence-bank-template.md" download>Download template &rarr;</a>
+            </div>
+          </article>
+
+          <article class="file-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-chapter">Chapter 3</span>
+                <span class="tag-type">.MD</span>
+              </div>
+              <h3>02 — 10-Minute JD Decoder &amp; Fit Scorecard</h3>
+              <p>60-second Ghost Job filter, 100-point Fit Score rubric (Tier 1 / Tier 2 / Skip), and 1-page Role Keyword &amp; Evidence Map worksheet.</p>
+            </div>
+            <div class="card-footer">
+              <a class="dl-link" href="downloads/files/02-jd-decoder-and-fit-scorecard.md" download>Download scorecard &rarr;</a>
+            </div>
+          </article>
+
+          <article class="file-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-chapter">Chapter 4</span>
+                <span class="tag-type">.MD</span>
+              </div>
+              <h3>03 — 25-Point Anti-AI-Voice Detox Checklist</h3>
+              <p>Pre-submission audit covering ATS single-column parsing, banned AI clichés, proof integrity, and a fast plain-English word-swap table.</p>
+            </div>
+            <div class="card-footer">
+              <a class="dl-link" href="downloads/files/03-anti-ai-voice-detox-checklist.md" download>Download checklist &rarr;</a>
+            </div>
+          </article>
+
+          <article class="file-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-chapter">Chapter 9</span>
+                <span class="tag-type">.CSV + GUIDE</span>
+              </div>
+              <h3>04 — Notion Job Search Pipeline OS</h3>
+              <p>1-click importable CSV database with Fit Score, Stage, Follow-Up Date, Outreach Log, and Resume Version columns—works in Notion, Google Sheets, and Excel.</p>
+            </div>
+            <div class="card-footer">
+              <a class="dl-link" href="downloads/files/04-notion-job-search-pipeline.csv" download>Download .CSV &rarr;</a>
+              <a class="dl-link" href="downloads/files/04-notion-job-search-os-guide.md" download>Setup Guide (.MD) &rarr;</a>
+            </div>
+          </article>
+
+          <article class="file-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-chapter">Chapters 1–9</span>
+                <span class="tag-type">48 PROMPTS</span>
+              </div>
+              <h3>05 — The Proof-First AI Prompt Vault</h3>
+              <p>48 modular, copy-paste prompts across all 8 stages: evidence mining, JD decoding, resume auditing, tough Voice Mode mock interviews, and salary negotiation.</p>
+            </div>
+            <div class="card-footer">
+              <a class="dl-link" href="downloads/files/05-prompt-vault-45-plus.md" download>Download 48 prompts &rarr;</a>
+            </div>
+          </article>
+
+          <article class="file-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-chapter">Chapters 5, 7, 8</span>
+                <span class="tag-type">18 SCRIPTS</span>
+              </div>
+              <h3>06 — Outreach &amp; Salary Negotiation Swipe File</h3>
+              <p>18 tested word-for-word scripts: sub-75-word hiring manager outreach, Day-5 bumps, proof-anchored thank-you notes, base counters, and signing-bonus pivots.</p>
+            </div>
+            <div class="card-footer">
+              <a class="dl-link" href="downloads/files/06-outreach-and-negotiation-scripts.md" download>Download scripts &rarr;</a>
+            </div>
+          </article>
+
+          <article class="file-card">
+            <div>
+              <div class="card-top">
+                <span class="tag-chapter">Chapter 9</span>
+                <span class="tag-type">.MD</span>
+              </div>
+              <h3>07 — 14-Day Sprint Tracker &amp; Funnel Retro</h3>
+              <p>Daily 45–90 minute check-off execution plan plus the Friday Funnel Diagnostic table to spot and fix your exact conversion bottleneck.</p>
+            </div>
+            <div class="card-footer">
+              <a class="dl-link" href="downloads/files/07-14-day-sprint-tracker.md" download>Download tracker &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quick-start">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">3-Minute Quick Start</div>
+          <h2>Set Up Your Job Search OS in Your Favorite Tool</h2>
+          <p class="section-desc">
+            Every file uses open, portable formats (<span class="inline-code">.csv</span> and <span class="inline-code">.md</span>) so you are never locked into a paid subscription.
+          </p>
+        </div>
+
+        <div class="panel">
+          <div class="tabs" role="tablist" aria-label="Setup tool options">
+            <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="notion">Notion (Recommended)</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="sheets">Google Sheets / Excel</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="docs">Obsidian / Word / Google Docs</button>
+          </div>
+
+          <div class="tab-pane active" id="tab-notion" role="tabpanel">
+            <ol class="steps">
+              <li>
+                <span class="step-num">1</span>
+                <div class="step-body">
+                  <strong>Download &amp; Unzip the Toolkit</strong>
+                  <span>Unzip <span class="inline-code">Hired-Not-Filtered-Companion-Toolkit.zip</span> to a dedicated folder on your computer.</span>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div class="step-body">
+                  <strong>Import the Pipeline CSV in 1 Click</strong>
+                  <span>Create a blank Notion page called <strong>Job Search OS</strong>, click <span class="inline-code">&bull;&bull;&bull; &rarr; Import &rarr; CSV</span>, and pick <span class="inline-code">04-notion-job-search-pipeline.csv</span>. Notion builds your interactive table automatically.</span>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div class="step-body">
+                  <strong>Add Board &amp; Follow-Up Views + Import Markdown Pages</strong>
+                  <span>Follow the 90-second steps in <span class="inline-code">04-notion-job-search-os-guide.md</span> to add Kanban Stage &amp; Follow-Ups Due views, and use <span class="inline-code">Import &rarr; Markdown</span> for your Career Evidence Bank and Prompt Vault.</span>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="tab-pane" id="tab-sheets" role="tabpanel">
+            <ol class="steps">
+              <li>
+                <span class="step-num">1</span>
+                <div class="step-body">
+                  <strong>Open the CSV Directly</strong>
+                  <span>In Google Sheets, choose <span class="inline-code">File &rarr; Import &rarr; Upload</span> and select <span class="inline-code">04-notion-job-search-pipeline.csv</span> (or double-click it in Microsoft Excel).</span>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div class="step-body">
+                  <strong>Enable Filter &amp; Sort by Next Follow-Up Date</strong>
+                  <span>Freeze Row 1 and turn on Data Filters so you can filter by <span class="inline-code">Tier 1</span> roles or sort upcoming follow-ups every morning in 5 minutes.</span>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div class="step-body">
+                  <strong>Replace the 3 Sample Rows With Your Real Applications</strong>
+                  <span>Use the included sample rows as formatting guides, then log every tailored PDF filename and Evidence ID you ship.</span>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="tab-pane" id="tab-docs" role="tabpanel">
+            <ol class="steps">
+              <li>
+                <span class="step-num">1</span>
+                <div class="step-body">
+                  <strong>For Obsidian / Markdown Users</strong>
+                  <span>Drop the entire unzipped folder straight into your Obsidian vault—every table, checklist, and prompt block renders natively.</span>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div class="step-body">
+                  <strong>For Google Docs &amp; Microsoft Word Users</strong>
+                  <span>Open any <span class="inline-code">.md</span> file in a plain-text viewer (or paste directly into Google Docs with <em>Markdown paste</em> enabled under <span class="inline-code">Tools &rarr; Preferences</span>) to keep clean headings and checklists.</span>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div class="step-body">
+                  <strong>Attach Your Evidence Bank to Your AI Project</strong>
+                  <span>Upload your completed <span class="inline-code">01-career-evidence-bank-template.md</span> into your private ChatGPT Project, Claude Project, or Gemini Gem alongside Prompt P01 below.</span>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="starter-prompt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Start Immediately</div>
+          <h2>Prompt P01 — Pin This in Your AI Workspace First</h2>
+          <p class="section-desc">
+            Paste these operating rules into your ChatGPT Project, Claude Project, or Gemini Gem before editing a single resume bullet. All 48 prompts are inside <span class="inline-code">05-prompt-vault-45-plus.md</span>.
+          </p>
+        </div>
+
+        <div class="prompt-box">
+          <div class="prompt-header">
+            <span class="prompt-title">P01 — PROOF-FIRST CAREER EDITOR INSTRUCTIONS</span>
+            <button class="copy-btn" type="button" id="copyPromptBtn">Copy Prompt</button>
+          </div>
+          <pre class="prompt-pre" id="starterPromptText">You are my candid, practical career strategist and resume editor. Follow these strict rules in every response:
+
+1. ZERO FABRICATION: Never invent metrics, tools, job titles, team sizes, or outcomes that I have not explicitly provided. If a bullet lacks numbers or context, ask me 1-3 sharp clarifying questions instead of guessing.
+2. PLAIN, CONCRETE ENGLISH: Write like a sharp hiring manager, not a marketing brochure. Prefer short active verbs (built, cut, fixed, led, shipped, audited, negotiated, reduced) over inflated corporate jargon.
+3. BANNED PHRASES: Never use these words or structures: delve, tapestry, testament, realm, game-changer, spearheaded, orchestrated, leveraged, fostered, seamless, robust, dynamic, cutting-edge, fast-paced, results-driven, synergy, visionary, passion for, thrilled to express, "not just X—it's Y."
+4. NO SYCOPHANCY: Do not flatter my resume or call my drafts "strong" or "impressive" unless they actually meet hiring-bar standards. Point out weak claims, vague phrasing, and missing proof directly.
+5. VARY RHYTHM: Never give every resume bullet the exact same sentence structure or end consecutive bullets with "...resulting in X." Keep bullets scannable (1-2 lines max).
+6. FLAG ASSUMPTIONS: Whenever you suggest a reframe for ATS alignment, mark it clearly so I can verify 100% factual accuracy.</pre>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="review-note">
+          <div>
+            <h3>Found the Book &amp; Toolkit Helpful?</h3>
+            <p>
+              Independent practical guides grow through honest reader feedback. If even one checklist, prompt, or salary script saved you time or helped you land a stronger offer, leaving a quick 2-sentence honest review on Amazon (or whichever store you bought the book from) truly helps other job seekers find it.
+            </p>
+          </div>
+          <a class="btn-primary" href="downloads/Hired-Not-Filtered-Companion-Toolkit.zip" download>
+            Download Toolkit (.ZIP)
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Daniel K. Brooks &middot; ClearSignal Press. Personal use granted to readers of <em>Hired, Not Filtered</em>.</span>
+      <span>Independent companion resource &middot; Not affiliated with Notion, Amazon, OpenAI, Anthropic, Google, or LinkedIn.</span>
+    </div>
+  </footer>
+
+  <script>
+    // Quick-start tab switching
+    document.querySelectorAll('.tab-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = btn.getAttribute('data-tab');
+        document.querySelectorAll('.tab-btn').forEach(function (b) {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        document.querySelectorAll('.tab-pane').forEach(function (p) {
+          p.classList.remove('active');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        var pane = document.getElementById('tab-' + target);
+        if (pane) pane.classList.add('active');
+      });
+    });
+
+    // One-click copy for P01 prompt
+    var copyBtn = document.getElementById('copyPromptBtn');
+    var promptEl = document.getElementById('starterPromptText');
+    if (copyBtn && promptEl) {
+      copyBtn.addEventListener('click', function () {
+        var text = promptEl.textContent || '';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            copyBtn.textContent = 'Copied!';
+            setTimeout(function () { copyBtn.textContent = 'Copy Prompt'; }, 2000);
+          });
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          copyBtn.textContent = 'Copied!';
+          setTimeout(function () { copyBtn.textContent = 'Copy Prompt'; }, 2000);
+        }
+      });
+    }
+  </script>
+</body>
+</html>
